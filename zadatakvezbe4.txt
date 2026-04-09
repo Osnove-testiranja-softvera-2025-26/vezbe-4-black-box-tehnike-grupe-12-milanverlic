@@ -1,0 +1,12 @@
+vke1: 0-1500
+vke2: 1501-5000
+vke3: 5001...
+nvke1: <=0
+nvke2: unos teksta
+
+predstavnici vke1: 200, 400, 700 izlaz: 195
+predstavnici vke2: 4000, 6000, izlaz: 295
+predstavnici vke3: 9000, 110000, izlaz: besplatna postarina i pakovanje
+
+predstavnici nvke1: -300, -30000, 0, izlaz: greska
+predstavnici nvke2: dvesto, tristo, izlaz: greska 
